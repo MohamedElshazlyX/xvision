@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XVision | Acquisition software for digital radiography</title>
+<meta name="description" content="XVision is acquisition and review software for digital radiography: DICOM worklist, flat-panel detector control, image processing, measurements and delivery to PACS. Windows and Linux.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="XVision | Acquisition software for digital radiography">
+<meta property="og:description" content="Worklist, detector control, image processing, measurements and PACS delivery for DR systems.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://xvision.xflare.digital/assets/img/og-image.jpg">
+<meta property="og:url" content="https://xvision.xflare.digital/">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=733ec3ee">
+</head>
+<body>
+
+<header class="top" id="top">
+    <div class="wrap top-inner">
+        <a class="brand" href="#top" aria-label="XVision home"><img src="assets/img/xvision-logo.png" alt="XVision" width="132" height="36"></a>
+        <nav class="menu" id="menu" aria-label="Main">
+            <a href="#product">Product</a>
+            <a href="#imaging">Image processing</a>
+            <a href="#specs">Specifications</a>
+            <a href="#downloads">Downloads</a>
+        </nav>
+        <a class="btn btn-dark" href="#contact" data-intent="demo">Contact sales</a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+</header>
+
+<main>
+<section class="intro">
+    <div class="wrap">
+        <div class="intro-text">
+            <h1>Acquisition software for digital radiography</h1>
+            <p class="lead">XVision runs the X-ray room workstation. It takes orders from the RIS, controls the flat-panel detector, processes and measures each image, and sends the finished study to PACS, film or media.</p>
+            <div class="actions">
+                <a class="btn btn-primary" href="#contact" data-intent="demo">Request a demonstration</a>
+                <a class="btn btn-plain" href="downloads/XVision-Product-Brochure.pdf" download>Download brochure (PDF)</a>
+            </div>
+        </div>
+        <figure class="screen screen-hero">
+            <img src="assets/img/exam-main.webp" alt="XVision exam workspace showing a chest radiograph with cardiothoracic ratio and distance measurements" width="1920" height="1080">
+        </figure>
+        <ul class="facts">
+            <li><b>Windows and Linux</b>Windows 10/11, AppImage and Debian packages</li>
+            <li><b>DICOM and HL7</b>Worklist, storage, MPPS, print, query/retrieve</li>
+            <li><b>Human and veterinary</b>Anatomy for six species</li>
+            <li><b>Eight languages</b>Including Arabic, Chinese and Korean</li>
+        </ul>
+    </div>
+</section>
+
+<section class="block" id="product">
+    <div class="wrap">
+        <h2>From the worklist to the archive</h2>
+        <p class="sub">The technologist works through one exam on one screen. Each step below is a part of the same workflow.</p>
+
+        <div class="row">
+            <div class="row-text">
+                <p class="step">1. Worklist</p>
+                <h3>Scheduled patients, ready when they arrive</h3>
+                <p>Orders come from the RIS through a DICOM Modality Worklist query or HL7, or are registered at the console. Search by ID or name, filter by date and status, and start an emergency exam with one click when there is no time to register the patient.</p>
+            </div>
+            <figure class="screen"><img loading="lazy" src="assets/img/worklist.webp" alt="Worklist with scheduled patients and planned views" width="1920" height="1080"></figure>
+        </div>
+
+        <div class="row row-flip">
+            <div class="row-text">
+                <p class="step">2. Planning</p>
+                <h3>Views chosen on the body figure</h3>
+                <p>Click a body region, pick the anatomy and the projections, or add a preset such as Chest 2V or Knee 3V. The same figure covers dogs, cats, horses, cattle and rabbits for veterinary practices.</p>
+            </div>
+            <figure class="screen"><img loading="lazy" src="assets/img/procedure.webp" alt="Procedure planning on the anatomical body figure" width="1920" height="1080"></figure>
+        </div>
+
+        <div class="row">
+            <div class="row-text">
+                <p class="step">3. Acquisition and measurement</p>
+                <h3>Expose, check, measure</h3>
+                <p>The detector state, battery, signal and temperature stay visible in the status bar. After the exposure the image can be accepted, rejected with a reason or retaken. More than 50 tools cover distances and angles, cardiothoracic ratio, leg-length discrepancy, hip and foot angles and spinal analysis.</p>
+            </div>
+            <figure class="screen"><img loading="lazy" src="assets/img/exam-tools.webp" alt="Measurement tools next to a chest radiograph" width="1920" height="1080"></figure>
+        </div>
+
+        <div class="row row-flip">
+            <div class="row-text">
+                <p class="step">4. Review and delivery</p>
+                <h3>Send, print, export, compare</h3>
+                <p>Studies go to one or more PACS, to DICOM film printers or system printers, to USB, CD/DVD or ISO with a portable viewer, or by email as images and PDF reports. The studies list shows what was sent and when, and any study can be compared side by side with a prior.</p>
+            </div>
+            <figure class="screen"><img loading="lazy" src="assets/img/compare.webp" alt="Side-by-side comparison of two chest studies" width="1920" height="1080"></figure>
+        </div>
+    </div>
+</section>
+
+<section class="block block-dark" id="imaging">
+    <div class="wrap split">
+        <div>
+            <h2>Image processing</h2>
+            <p class="sub">Images are processed at 16 bits. A five-step detail enhancer brings out bone trabeculae and lung markings without flattening overall contrast. Defaults are set per anatomy and per detector, so most images are ready as they arrive.</p>
+            <dl class="pairs">
+                <div><dt>Tone</dt><dd>Window and level, invert, LUT editor with histogram</dd></div>
+                <div><dt>Detail</dt><dd>Detail enhancer XS to XH, sharpness, noise reduction</dd></div>
+                <div><dt>Grid lines</dt><dd>Vertical, horizontal or automatic suppression</dd></div>
+                <div><dt>Geometry</dt><dd>Crop, rotate, crop to collimation, shot templates</dd></div>
+                <div><dt>Long length</dt><dd>Stitching of overlapping exposures</dd></div>
+            </dl>
+        </div>
+        <div>
+            <div class="compare-slider" style="--pos:50%">
+                <img src="assets/img/proc-after-crop.webp" alt="Processed chest radiograph" width="900" height="900">
+                <div class="before"><img src="assets/img/proc-raw-crop.webp" alt="The same radiograph before processing" width="900" height="900"></div>
+                <span class="tag tag-l">Unprocessed</span><span class="tag tag-r">Processed</span>
+                <div class="handle" aria-hidden="true"><span></span></div>
+                <input type="range" min="0" max="100" value="50" aria-label="Move to compare the unprocessed and the processed image">
+            </div>
+            <p class="note">Drag the line to compare the unprocessed and the processed image.</p>
+        </div>
+    </div>
+</section>
+
+<section class="block" id="specs">
+    <div class="wrap">
+        <h2>Specifications</h2>
+        <p class="sub">XVision 0.1. Detector support depends on the installed drivers and licence.</p>
+        <table class="spec">
+            <tbody>
+                <tr><th>Operating systems</th><td>Windows 10 and 11 (64-bit); Linux 64-bit (AppImage, Debian package)</td></tr>
+                <tr><th>Display</th><td>1920 × 1080 or higher; touch operation and on-screen keyboard</td></tr>
+                <tr><th>Detectors</th><td>Up to four per workstation. Drivers for CareRay and YuYing flat panels; AED and software-triggered acquisition</td></tr>
+                <tr><th>DICOM</th><td>Storage, Modality Worklist, Query/Retrieve (C-FIND, C-GET), MPPS, Storage Commitment, Basic Grayscale Print, Verification; DICOMweb STOW-RS and QIDO-RS; TLS per destination</td></tr>
+                <tr><th>HL7</th><td>Orders received by the built-in worklist server; results to an HL7 destination</td></tr>
+                <tr><th>Built-in servers</th><td>Local PACS and local Modality Worklist server</td></tr>
+                <tr><th>Output</th><td>PACS; DICOM film and system printers; PNG, JPEG, TIFF, BMP, DICOM, RAW; USB, CD/DVD and ISO with DICOMDIR and portable viewer; email; PDF reports</td></tr>
+                <tr><th>Measurements</th><td>More than 50 tools, including distance, angle, Cobb angle, cardiothoracic ratio, leg-length discrepancy, hip, foot and spinal analysis</td></tr>
+                <tr><th>Species</th><td>Human, dog, cat, horse, cattle, rabbit</td></tr>
+                <tr><th>Languages</th><td>English, Arabic, Spanish, French, German, Portuguese (Brazil), Chinese (Simplified), Korean</td></tr>
+                <tr><th>Security</th><td>Encrypted patient database, user accounts with four roles, audit log, lock screen, hardware-bound licence</td></tr>
+                <tr><th>Quality assurance</th><td>Usage statistics and reject analysis by reason, operator, anatomy and detector; CSV and PDF export</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="block block-soft" id="downloads">
+    <div class="wrap">
+        <h2>Downloads</h2>
+        <div class="files">
+            <a class="file" href="downloads/XVision-Product-Brochure.pdf" download>
+                <img loading="lazy" src="assets/img/cover-brochure.webp" alt="" width="960" height="540">
+                <span class="file-text"><b>Product brochure</b><span>PDF, 15 pages, 14 MB</span></span>
+                <span class="file-link">Download</span>
+            </a>
+            <a class="file" href="#contact" data-intent="download">
+                <img loading="lazy" src="assets/img/worklist.webp" alt="" width="1920" height="1080">
+                <span class="file-text"><b>XVision installer</b><span>Windows and Linux. Requires a licence for the workstation.</span></span>
+                <span class="file-link">Request download link</span>
+            </a>
+        </div>
+        <p class="note">The installer is sent on request together with licence activation instructions. The operation manual is included with the software.</p>
+    </div>
+</section>
+
+<section class="block" id="contact">
+    <div class="wrap split">
+        <div>
+            <h2>Contact</h2>
+            <p class="sub">Ask for a demonstration with your detector and PACS, or for the installer download link. We reply by email.</p>
+            <p class="contact-line" data-show="contactEmail"><a data-site-href="mailto:" data-site="contactEmail"></a></p>
+            <p class="contact-line" data-show="contactPhone"><a data-site-href="tel:" data-site="contactPhone"></a></p>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+            <fieldset class="choice">
+                <legend>I would like</legend>
+                <label><input type="radio" name="intent" value="demo" checked> a demonstration</label>
+                <label><input type="radio" name="intent" value="download"> the download link</label>
+            </fieldset>
+            <div class="row2">
+                <label>Name<input name="name" autocomplete="name" required></label>
+                <label>Organisation<input name="org" autocomplete="organization" required></label>
+            </div>
+            <div class="row2">
+                <label>Email<input name="email" type="email" autocomplete="email" required></label>
+                <label><span>Phone <em>optional</em></span><input name="phone" type="tel" autocomplete="tel"></label>
+            </div>
+            <div class="row2">
+                <label><span>Country <em>optional</em></span><input name="country" autocomplete="country-name"></label>
+                <label><span>Detector in use <em>optional</em></span><input name="detector"></label>
+            </div>
+            <label><span>Message <em>optional</em></span><textarea name="message" rows="4"></textarea></label>
+            <div class="form-foot">
+                <button class="btn btn-primary" type="submit">Send</button>
+                <p class="form-note" id="form-note" role="status">Opens your email program with the request filled in.</p>
+            </div>
+        </form>
+    </div>
+</section>
+</main>
+
+<footer class="foot">
+    <div class="wrap foot-inner">
+        <img src="assets/img/xvision-logo.png" alt="XVision" width="104" height="28">
+        <p>© <span id="year">2026</span> <span data-site="companyName">XFlare</span>. Screens show demonstration data. Specifications may change without notice. DICOM is a registered trademark of NEMA; other names are trademarks of their owners.</p>
+    </div>
+</footer>
+
+<script src="config.js?v=c0de1212"></script>
+<script src="main.js?v=733ec3ee"></script>
+</body>
+</html>
